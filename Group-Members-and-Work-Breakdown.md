@@ -1,4 +1,4 @@
-##Team
+## Team
 * Sayeef Alam - Team Lead 
 * Parth Shah - Flex Lead 
 * Ariton Sefedini - Backend Lead 
