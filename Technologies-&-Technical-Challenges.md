@@ -9,5 +9,5 @@
 
 * CSS - we are aiming to create an aesthetically pleasing web-app without any model to mimic
 
-* Learning a new stack in 4 days
+* Learning, implementing, and nutting to a new stack in 4 days
 
