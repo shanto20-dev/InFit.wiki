@@ -24,7 +24,7 @@
 * Build front-end outfit view page - Ariton
 
 ### Day 4
-Tie out lose ends - All
-Work on the search bar - All
-Debug - Parth
+* Tie out lose ends - All
+* Work on the search bar - All
+* Debug - Parth
 
