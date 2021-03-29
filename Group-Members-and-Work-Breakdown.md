@@ -1,4 +1,8 @@
-**Sayeef Alam, Parth Shah, Ariton Sefedini, Lakhte Agha**
+##Team
+* Sayeef Alam - Team Lead 
+* Parth Shah - Flex Lead 
+* Ariton Sefedini - Backend Lead 
+* Lakhte Agha - Frontend Lead
 
 ### Day 1
 
