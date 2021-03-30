@@ -1,7 +1,7 @@
-### Backend: Node, Express, MongoDB
+### Backend: Node JS, Express, MongoDB
 
 
-### Frontend: React and React Native with Redux
+### Frontend: React and React Native with Redux, HTML, CSS, 
 
 ### Challenges
 
